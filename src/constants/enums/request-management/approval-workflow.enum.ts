@@ -1,0 +1,8 @@
+export enum RequestStepStatus {
+  SUBMITTED = 'SUBMITTED',
+  RECALLED = 'RECALLED',
+  ACTIVE = 'ACTIVE',
+  COMPLETED = 'COMPLETED',
+  APPROVED = 'APPROVED',
+  SENT_BACK = 'SENT_BACK',
+}

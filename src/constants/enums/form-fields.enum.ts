@@ -1,0 +1,72 @@
+export enum FieldType {
+  TEXT = 'TEXT',
+  TEXT_AREA = 'TEXT AREA',
+  ALPHA_NUMERIC = 'ALPHA_NUMERIC',
+  NUMBER = 'NUMBER',
+  DATE = 'DATE',
+  DROPDOWN_SINGLE = 'DROPDOWN SINGLE',
+  DROPDOWN_MULTI = 'DROPDOWN MULTI',
+  FILE_UPLOAD = 'FILE UPLOAD',
+  // AUTO_NUMBER = 'AUTO_NUMBER',
+  BOOLEAN = 'BOOLEAN',
+  RADIO = 'RADIO',
+  CHECKBOX_SINGLE = 'CHECKBOX SINGLE',
+  CHECKBOX_MULTI = 'CHECKBOX MULTI',
+  EMAIL = 'EMAIL',
+  PASSWORD = 'PASSWORD',
+  RATING = 'RATING',
+  SLIDER = 'SLIDER',
+  SECTION = 'SECTION',
+}
+
+export enum ModuleType {
+  CASE = 'CASE',
+  REQUEST = 'REQUEST',
+  INVESTIGATION = 'INVESTIGATION',
+  NOTICE = 'NOTICE',
+  TASK_LIST = 'TASK_LIST',
+}
+
+export enum FromFieldAction {
+  SHOW = 'SHOW',
+  HIDE = 'HIDE',
+  ENABLE = 'ENABLE',
+  DISABLE = 'DISABLE',
+  SET_VALUE = 'SET_VALUE',
+  UPDATE_OPTIONS = 'UPDATE_OPTIONS',
+  MANDATORY = 'MANDATORY',
+  NON_MANDATORY = 'NON_MANDATORY',
+}
+
+export enum FieldPermissionType {
+  VIEW = 'VIEW',
+  EDIT = 'EDIT',
+}
+
+export enum FormFieldDependencyOperator {
+  EQUALS = 'EQUALS',
+  NOTEQUALS = 'NOTEQUALS',
+  IS_ANY_OF = 'IS_ANY_OF',
+  IS_NOT_ANY_OF = 'IS_NOT_ANY_OF',
+}
+
+export enum FormEntryType {
+  SINGLE = 'SINGLE',
+  MULTIPLE = 'MULTIPLE',
+}
+
+export enum FormFieldType {
+  SECTION = 'SECTION',
+  FIELD = 'FIELD',
+  SUBFORM = 'SUBFORM',
+}
+
+export enum FormType {
+  FORM = 'FORM',
+  SUBFORM = 'SUBFORM',
+}
+
+export enum StopType {
+  HARD_STOP = 'HARD_STOP',
+  SOFT_STOP = 'SOFT_STOP',
+}

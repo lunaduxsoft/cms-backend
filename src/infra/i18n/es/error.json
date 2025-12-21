@@ -1,0 +1,10 @@
+{
+  "error": {
+    "record_not_found": "Registro No Encontrado",
+    "record_exists": "El Registro Ya Existe",
+    "failed_to_create_record": "Falló al Crear el Registro",
+    "failed_to_retrieve_record": "Falló al Recuperar los Registros",
+    "failed_to_update_record": "Falló al Actualizar el Registro",
+    "failed_to_soft_delete_record": "Falló al Eliminar Suavemente el Registro"
+  }
+}

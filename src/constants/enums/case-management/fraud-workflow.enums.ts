@@ -1,0 +1,52 @@
+export enum CaseStepStatus {
+  ACTIVE = 'ACTIVE',
+  COMPLETED = 'COMPLETED',
+}
+
+export enum CaseAsigneeType {
+  GROUP = 'GROUP',
+  USER = 'USER',
+}
+
+export enum UserLevelCta {
+  ASSIGN_GROUP = 'ASSIGN_GROUP',
+  ASSIGN_USER = 'ASSIGN_USER',
+  SEND_FOR_APPROVAL = 'SEND_FOR_APPROVAL',
+  SEND_BACK = 'SEND_BACK',
+  APPROVE_AND_FORWARD = 'APPROVE_AND_FORWARD',
+  APPROVE_AND_PUSH_TO_NEXT_DEPARTMENT = 'APPROVE_AND_PUSH_TO_NEXT_DEPARTMENT',
+  REASSIGN = 'REASSIGN',
+  // FORWARD_OUTSIDE_WORKFLOW = 'FORWARD_OUTSIDE_WORKFLOW',
+}
+
+export enum GroupLevelDefaultCta {
+  APPROVE_AND_FORWARD = 'APPROVE_AND_FORWARD',
+  APPROVE_AND_PUSH_TO_NEXT_DEPARTMENT = 'APPROVE_AND_PUSH_TO_NEXT_DEPARTMENT',
+}
+
+export enum WorflowTransitionType {
+  AUTO = 'AUTO',
+  MANUAL = 'MANUAL',
+}
+
+export enum WorkflowTriggerEvent {
+  CASE_CREATED = 'CASE_CREATED',
+  CASE_UPDATED = 'CASE_UPDATED',
+}
+
+export enum ExecuteGroupAction {
+  SKIP = 'SKIP',
+}
+
+export enum UserLevelAssignedActor {
+  USER = 'USER',
+  ROLE = 'ROLE',
+}
+
+export enum UserLevelRole {
+  ON_DEMAND = 'ON_DEMAND',
+  DEPARTMENT_HEAD = 'DEPARTMENT_HEAD',
+  REPORTING_MANAGER = 'REPORTING_MANAGER',
+  CASE_CREATOR = 'CASE_CREATOR',
+  GROUP_ACTION = 'GROUP_ACTION',
+}
